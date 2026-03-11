@@ -78,9 +78,9 @@ const FeedbackForm: React.FC = () => {
   };
 
   return (
-    <div className="w-full min-h-full flex justify-center items-center">
+    <div className="w-full flex justify-center">
       <div
-        className="bg-cover bg-center pt-[150px] pb-2 px-2 rounded-[40px] w-full max-w-sm shadow-xl"
+        className="bg-cover bg-center pt-[100px] pb-2 px-2 w-full max-w-[430px] shadow-xl min-h-dvh flex flex-col"
         style={{ backgroundImage: `url(${bg})` }}
       >
         <Form
@@ -90,11 +90,13 @@ const FeedbackForm: React.FC = () => {
           className="bg-card relative "
           requiredMark={true}
           style={{
-            maxWidth: 400,
-            margin: '0 auto',
+            maxWidth: 430,
+            // margin: '0 auto',
             border: '1px solid var(--border)',
             borderRadius: 40,
-            flexGrow: 1,
+            flex: 1,
+            display: 'flex',
+            flexDirection: 'column',
             background: '#e7e7e7ff',
             paddingTop: 50,
             paddingLeft: 20,
@@ -183,7 +185,7 @@ const FeedbackForm: React.FC = () => {
             />
           </Form.Item>
 
-          <Form.Item>
+          <Form.Item className="!mt-auto">
             <Button
               type="primary"
               htmlType="submit"

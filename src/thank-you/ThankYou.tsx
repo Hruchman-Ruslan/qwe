@@ -37,11 +37,9 @@ export default function ThankYou() {
   return (
     <div className="w-full flex justify-center">
       <div
-        className="w-full max-w-sm rounded-[40px] overflow-hidden border border-gray-200 p-2 pt-24 shadow-xl"
+        className="w-full max-w-[430px] overflow-hidden border border-gray-200 p-2 shadow-xl bg-cover bg-center min-h-dvh flex flex-col"
         style={{
           backgroundImage: `url(${bg})`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
         }}
       >
         <div className="h-56 relative flex justify-center">
@@ -52,7 +50,7 @@ export default function ThankYou() {
           />
         </div>
 
-        <div className="bg-gray-200 px-5 pt-40 pb-6 text-center rounded-[40px]">
+        <div className="bg-gray-200 px-5 pt-40 pb-6 text-center rounded-[40px] flex flex-col flex-1">
           <h2 className="font-recoleta font-medium text-2xl text-stone-600 m-0 px-2">
             Our manager will contact you ASAP
           </h2>
@@ -66,7 +64,7 @@ export default function ThankYou() {
               onClick={() => {
                 window.location.href = redirectURL;
               }}
-              className="!font-recoleta mt-15 w-full h-auto !text-stone-600 !text-lg !p-6 !rounded-xl border-none shadow-none cursor-pointer !bg-mint"
+              className="!font-recoleta mt-auto w-full h-auto !text-stone-600 !text-lg !p-6 !rounded-xl border-none shadow-none cursor-pointer !bg-mint"
             >
               Leave google review
             </Button>
