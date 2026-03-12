@@ -96,7 +96,7 @@ const RatingForm: React.FC = () => {
         <iframe
           src={`https://maps.google.com/maps?q=${lat},${lng}&z=15&output=embed`}
           width="150%"
-          height="130"
+          height="110"
           style={{ border: 0, display: 'block' }}
           loading="lazy"
         />
@@ -132,19 +132,17 @@ const RatingForm: React.FC = () => {
             backgroundImage: `url(${bg})`,
           }}
         >
-          <div className="h-56 relative flex justify-center">
+          <div className="bg-gray-200 px-5 pb-6 pt-32 text-center rounded-[40px] flex flex-col mt-auto">
             <img
               src={star_dog}
               alt="Star Dog"
-              className="h-52 absolute -bottom-42"
-            />
-          </div>
+              className="h-52 -mt-52 mb-10 mx-auto"
 
-          <div className="bg-gray-200 px-5 pt-50 pb-6 text-center rounded-[40px] flex flex-col flex-1">
-            <h2 className="font-recoleta font-medium text-2xl text-stone-600 mt-5">
+            />
+            <h2 className="font-recoleta font-medium text-2xl text-stone-600 mb-5">
               You're a star!
             </h2>
-            <p className="font-recoleta text-stone-600 text-sm px-10 mt-4">
+            <p className="font-recoleta text-stone-600 text-sm px-10 mb-10">
               You're a star!
               <br />
               Help others find us by sharing your experience.
@@ -177,11 +175,12 @@ const RatingForm: React.FC = () => {
           style={{
             width: '100%',
             backgroundImage: `url(${bg_rating})`,
-            paddingTop: 60,
+            paddingTop: 10,
             paddingBottom: 10,
             paddingLeft: 5,
             paddingRight: 5,
             borderRadius: 12,
+            marginBottom: 'auto',
           }}
         >
           <div style={{ display: 'flex', justifyContent: 'center' }}>
@@ -203,7 +202,7 @@ const RatingForm: React.FC = () => {
 
           {(mapCoords || locationData.address || locationData.phone) && (
           <div
-            className="mt-10 w-full rounded-xl overflow-hidden relative"
+            className="mt-5 w-full rounded-xl overflow-hidden relative"
             style={{ height: 100 }}
           >
             {renderMap()}
@@ -249,7 +248,7 @@ const RatingForm: React.FC = () => {
             flex: 1,
           }}
         >
-          <h2 className="font-recoleta mt-10 text-brand text-2xl font-medium">
+          <h2 className="font-recoleta mt-5 text-brand text-2xl font-medium">
             How was your Experience?
           </h2>
 
@@ -261,7 +260,7 @@ const RatingForm: React.FC = () => {
             <img src={rating_dog} alt="Dog" width={'full'} />
           </div>
 
-          <div className="flex justify-center gap-x-10 w-full mt-auto pb-10">
+          <div className="flex justify-center gap-x-10 w-full mt-auto pb-5">
             <Button
               type="primary"
               danger

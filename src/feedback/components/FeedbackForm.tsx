@@ -80,7 +80,7 @@ const FeedbackForm: React.FC = () => {
   return (
     <div className="w-full flex justify-center">
       <div
-        className="bg-cover bg-center pt-[100px] pb-2 px-2 w-full max-w-[430px] shadow-xl min-h-dvh flex flex-col"
+        className="bg-cover bg-center p-2 w-full max-w-[430px] shadow-xl min-h-dvh flex flex-col"
         style={{ backgroundImage: `url(${bg})` }}
       >
         <Form
@@ -91,19 +91,19 @@ const FeedbackForm: React.FC = () => {
           requiredMark={true}
           style={{
             maxWidth: 430,
-            // margin: '0 auto',
             border: '1px solid var(--border)',
             borderRadius: 40,
-            flex: 1,
             display: 'flex',
             flexDirection: 'column',
             background: '#e7e7e7ff',
-            paddingTop: 50,
+            paddingTop: 55,
             paddingLeft: 20,
             paddingRight: 20,
+            paddingBottom: 20,
+            marginTop: 'auto',
           }}
         >
-          <div className="absolute -top-18 left-1/2 -translate-x-1/2 w-58">
+          <div className="absolute -top-23 left-1/2 -translate-x-1/2 w-58">
             <img src={feedback_dog} alt="Feedback Dog" width="100%" />
           </div>
 
@@ -117,7 +117,7 @@ const FeedbackForm: React.FC = () => {
                 fontWeight: 500,
                 fontSize: '22px',
                 textAlign: 'center',
-                marginTop: '50px',
+                marginTop: '20px',
                 width: '220px',
               }}
             >
@@ -126,7 +126,6 @@ const FeedbackForm: React.FC = () => {
           </Space>
 
           <Form.Item
-            className="!mt-10"
             style={{ color: 'var(--card) !important' }}
             name="name"
             rules={[{ required: true }]}
@@ -147,7 +146,6 @@ const FeedbackForm: React.FC = () => {
           </Form.Item>
 
           <Form.Item
-            className="!mt-1"
             name="phone"
             rules={[
               {
@@ -173,7 +171,6 @@ const FeedbackForm: React.FC = () => {
           </Form.Item>
 
           <Form.Item
-            className="!mt-1"
             name="feedback"
             rules={[{ required: true, message: 'Please share your feedback!' }]}
           >
@@ -185,12 +182,12 @@ const FeedbackForm: React.FC = () => {
             />
           </Form.Item>
 
-          <Form.Item className="!mt-auto">
+          <Form.Item className="!mt-auto !mb-0">
             <Button
               type="primary"
               htmlType="submit"
               block
-              className="mt-5 !font-recoleta !py-6 !rounded-lg !bg-mint !text-brand"
+              className="!font-recoleta !py-6 !rounded-lg !bg-mint !text-brand"
               style={{
                 fontWeight: 400,
                 fontSize: '18px',

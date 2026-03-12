@@ -42,19 +42,16 @@ export default function ThankYou() {
           backgroundImage: `url(${bg})`,
         }}
       >
-        <div className="h-56 relative flex justify-center">
+        <div className="bg-gray-200 px-5 pb-6 pt-22 text-center rounded-[40px] flex flex-col mt-auto">
           <img
             src={review_dog}
             alt="Dog"
-            className="h-55 absolute -bottom-26"
+            className="h-52 -mt-52 mb-20 mx-auto"
           />
-        </div>
-
-        <div className="bg-gray-200 px-5 pt-40 pb-6 text-center rounded-[40px] flex flex-col flex-1">
-          <h2 className="font-recoleta font-medium text-2xl text-stone-600 m-0 px-2">
+          <h2 className="font-recoleta font-medium text-2xl text-stone-600 m-0 px-2 mb-5">
             Our manager will contact you ASAP
           </h2>
-          <p className="font-recoleta text-stone-600 text-sm px-10 mt-4">
+          <p className="font-recoleta text-stone-600 text-sm px-10 mb-10">
             Please do not leave bad review on google it will hurt our business a
             lot
           </p>
